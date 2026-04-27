@@ -1,0 +1,119 @@
+/* public/css/style.css */
+
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif; /* Fonte limpa e moderna para leitura */
+    background-color: #FAFAFA; /* Fundo off-white, não 100% branco, cansa menos a vista */
+    color: #111111;
+}
+
+/* =========================================
+   CABEÇALHO MINIMALISTA
+   ========================================= */
+.site-header {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #EAEAEA;
+    padding: 25px 0;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Cinzel', serif;
+    font-size: 24px;
+    letter-spacing: 4px;
+    color: #000000;
+    text-decoration: none;
+}
+
+.nav-links a {
+    margin-left: 35px;
+    text-decoration: none;
+    color: #555555;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #000000;
+}
+
+/* Área de conteúdo central */
+.site-content {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+/* =========================================
+   VITRINE DE PRODUTOS 
+   ========================================= */
+.produtos-grid {
+    display: grid;
+    /* Adapta as colunas automaticamente ao tamanho da tela */
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.produto-card {
+    background: #FFFFFF;
+    border: 1px solid #EAEAEA;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.produto-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.produto-img {
+    background: #F5F5F5;
+    height: 280px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #AAAAAA;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.produto-categoria {
+    font-size: 11px;
+    color: #888888;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.produto-nome {
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 15px;
+    color: #111111;
+}
+
+.produto-preco {
+    font-size: 18px;
+    font-weight: 600;
+    color: #000000;
+}
